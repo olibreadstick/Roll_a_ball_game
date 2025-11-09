@@ -1,0 +1,36 @@
+# Unity generated folders (DO NOT COMMIT)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+
+# User-specific
+UserSettings/
+*.user
+*.userprefs
+
+# VS / Rider / IDE stuff
+.vs/
+.idea/
+*.sln
+*.csproj
+*.pidb
+*.suo
+*.tmp
+*.booproj
+*.svd
+
+# Crash / debug
+*.stacktrace
+
+# Build outputs
+*.apk
+*.aab
+*.app
+*.exe
+*.ipa
+*.dll
+*.pdb
